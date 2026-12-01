@@ -1,0 +1,9 @@
+@echo off
+cd /d "%~dp0"
+call npm ci
+if errorlevel 1 (
+ pause
+ exit /b 1
+)
+call npm run dev
+pause
