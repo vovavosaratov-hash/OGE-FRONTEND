@@ -6,6 +6,6 @@ if errorlevel 1 (
  pause
  exit /b 1
 )
-start "" http://localhost:4173
+start "" http://localhost:4173/?demo=1
 node serve.mjs
 pause
